@@ -42,7 +42,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: Why is the grad student's lab always freezing?<br>A: Because it's full of "zero citations".
+  Q: Why are gene annotators so lonely?<br>A: Because they always work alone (own).
 </p>
 <!-- BIO_JOKE_END -->
 
