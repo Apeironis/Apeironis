@@ -25,6 +25,14 @@ jokes = [
     "Q: Why was the VCF file always anxious?<br>A: Because it had too many variants and couldn't decide which one was pathogenic.",
     "Q: What's a bioinformatician's favorite dance?<br>A: The SAM‑samba, because it's always ready to be converted to BAM.",
     "Q: Why did the reference genome break up with the query sequence?<br>A: Because the query was too fragmented and had too many gaps.",
+    "Q: How do you make a bioinformatician cry?<br>A: Ask them to manually edit a large GTF file.",
+    "Q: Why did the R script break up with the Python script?<br>A: Because they couldn't agree on package management.",
+    "Q: What is a bioinformatician's favorite type of music?<br>A: Heavy *P*-value.",
+    "Q: Why did the sequence alignment take so long?<br>A: Because it was trying to find the *perfect match* on Tinder.",
+    "Q: What do you call a bioinformatician who can't code?<br>A: A biologist.",
+    "Q: Why did the BED file refuse to talk to the GTF file?<br>A: Because they didn't share the same *coordinates*.",
+    "Q: Why was the RNA-seq data so tired?<br>A: It had too many *splice* variants to deal with.",
+    "Q: What's the difference between a bioinformatician and a wizard?<br>A: A wizard knows what's in their pipeline."
 ]
 
 '''
@@ -42,15 +50,23 @@ DNA跳舞：基因/牛仔裤
 12.喜欢黑暗：Illumina
 测序仪与PCR分手：amplification of feelings
 失败测序：bad read
-生信人约会：mismatches/pair
+约会：mismatches/pair
 FASTQ对参考基因组：5% unmapped
 17.带梯子：coverage mountain
 双端测序 vs 单端
 组装完的 contig 仍有 gaps
 命令行找爱情
 VCF 文件的焦虑
-生信人的最爱舞蹈
+最爱的舞蹈
 23.参考基因组与 query 分手
+手动修改GTF：？
+R与Python之争：包管理不兼容
+重金属音乐：Heavy P-value (P值/重金属)
+完美匹配：Tinder找对象
+生物学家
+29.BED与GTF：坐标系不共享
+RNA-seq心累：可变剪接太多
+巫师知道pipeline里有什么
 '''
 
 def update_readme():
