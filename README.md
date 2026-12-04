@@ -1,7 +1,6 @@
 # Greetings
 
 <p align="center">
-</p>
   <img src="https://readme-jokes.vercel.app/api?theme=dark" alt="程序员的每日笑话" width="500"/>
 </p>
 
