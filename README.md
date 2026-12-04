@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Greetings
 
 <p align="center">
