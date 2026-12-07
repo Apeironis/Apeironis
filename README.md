@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: What did the contig say when it was finally assembled?<br>A: "I finally feel complete, but I still have gaps."
+  Q: Why are gene annotators so lonely?<br>A: Because they always work alone (own).
 </p>
 <!-- BIO_JOKE_END -->
 
