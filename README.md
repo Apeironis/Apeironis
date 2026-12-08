@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: Why are gene annotators so lonely?<br>A: Because they always work alone (own).
+  Q: Why did the BED file refuse to talk to the GTF file?<br>A: Because they didn't share the same *coordinates*.
 </p>
 <!-- BIO_JOKE_END -->
 
