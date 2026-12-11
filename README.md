@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: Why did the bioinformatician break up with their partner?<br>A: Because they couldn't handle the pair‑end reads – they always wanted single‑end.
+  Q: What do you call a bioinformatician who can't code?<br>A: A biologist.
 </p>
 <!-- BIO_JOKE_END -->
 
