@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: Why did DNA go dancing?<br>A: Because it had good genes (jeans).
+  Q: Why don't plants get colds?<br>A: Because they always stay "green".
 </p>
 <!-- BIO_JOKE_END -->
 
