@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: Why do bioinformaticians love the dark?<br>A: Because their data is always on Illumina.
+  Q: Why is the grad student's lab always freezing?<br>A: Because it's full of "zero citations".
 </p>
 <!-- BIO_JOKE_END -->
 
