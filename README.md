@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: Why is the grad student's lab always freezing?<br>A: Because it's full of "zero citations".
+  Q: Why did the bioinformatician break up with their partner?<br>A: Because they couldn't handle the pair‑end reads – they always wanted single‑end.
 </p>
 <!-- BIO_JOKE_END -->
 
