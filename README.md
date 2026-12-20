@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: Why did the bioinformatician break up with their laptop?<br>A: It took up too much space on the desk.
+  Q: What's the difference between a bioinformatician and a wizard?<br>A: A wizard knows what's in their pipeline.
 </p>
 <!-- BIO_JOKE_END -->
 
