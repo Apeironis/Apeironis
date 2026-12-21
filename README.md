@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: What's the difference between a bioinformatician and a wizard?<br>A: A wizard knows what's in their pipeline.
+  Q: Why did the sequence alignment take so long?<br>A: Because it was trying to find the *perfect match* on Tinder.
 </p>
 <!-- BIO_JOKE_END -->
 
