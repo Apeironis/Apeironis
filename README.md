@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: Why did the sequence alignment take so long?<br>A: Because it was trying to find the *perfect match* on Tinder.
+  Q: How do you make a bioinformatician cry?<br>A: Ask them to manually edit a large GTF file.
 </p>
 <!-- BIO_JOKE_END -->
 
