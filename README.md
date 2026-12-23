@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: How do you make a bioinformatician cry?<br>A: Ask them to manually edit a large GTF file.
+  Q: What did the DNA say to the other DNA?<br>A: Do these genes make me look fat?
 </p>
 <!-- BIO_JOKE_END -->
 
