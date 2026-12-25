@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: How do you make a bioinformatician cry?<br>A: Ask them to manually edit a large GTF file.
+  Q: How to make a grad student shiver in one second?<br>A: Whisper: "Your file is not saved."
 </p>
 <!-- BIO_JOKE_END -->
 
