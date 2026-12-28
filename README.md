@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: Why do bioinformaticians love the dark?<br>A: Because their data is always on Illumina.
+  Q: What is a bioinformatician's favorite type of music?<br>A: Heavy *P*-value.
 </p>
 <!-- BIO_JOKE_END -->
 
