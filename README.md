@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: What is a bioinformatician's favorite type of music?<br>A: Heavy *P*-value.
+  Q: Why did the bioinformatician break up with their partner?<br>A: Because they couldn't handle the pair‑end reads – they always wanted single‑end.
 </p>
 <!-- BIO_JOKE_END -->
 
