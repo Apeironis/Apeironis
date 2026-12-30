@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: Why did the bioinformatician break up with their partner?<br>A: Because they couldn't handle the pair‑end reads – they always wanted single‑end.
+  Q: What did the DNA say to the other DNA?<br>A: Do these genes make me look fat?
 </p>
 <!-- BIO_JOKE_END -->
 
