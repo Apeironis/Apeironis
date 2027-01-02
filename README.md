@@ -45,7 +45,7 @@
 
 <!-- BIO_JOKE_START -->
 <p align="center">
-  Q: What's a bioinformatician's favorite dance?<br>A: The SAM‑samba, because it's always ready to be converted to BAM.
+  Q: What's the difference between a bioinformatician and a wizard?<br>A: A wizard knows what's in their pipeline.
 </p>
 <!-- BIO_JOKE_END -->
 
